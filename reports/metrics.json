@@ -1,0 +1,485 @@
+{
+  "eda": {
+    "data_quality": {
+      "rows_raw": 30000,
+      "cols_raw": 29,
+      "rows_clean": 30000,
+      "dropped_unnamed_columns": [
+        "Unnamed: 25",
+        "Unnamed: 26",
+        "Unnamed: 27",
+        "Unnamed: 28"
+      ],
+      "missing_values_in_data_columns": 0,
+      "duplicate_rows_excl_id": 35,
+      "duplicate_feature_rows_excl_id_and_target": 56,
+      "id_is_unique": true,
+      "undocumented_education_codes_remapped_to_other": 345,
+      "undocumented_marriage_codes_remapped_to_other": 54,
+      "note_on_duplicates": "Exact feature duplicates are preserved to match the standard 30,000-row benchmark."
+    },
+    "overview": {
+      "total_clients": 30000,
+      "total_defaults": 6636,
+      "total_non_defaults": 23364,
+      "overall_default_rate": 0.2212,
+      "age_min": 21,
+      "age_max": 79,
+      "age_median": 34.0,
+      "age_mean": 35.49,
+      "limit_bal_min": 10000.0,
+      "limit_bal_median": 140000.0,
+      "limit_bal_mean": 167484.32,
+      "limit_bal_max": 1000000.0
+    },
+    "default_rate_by_sex": [
+      {
+        "category": "Male",
+        "count": 11888,
+        "defaults": 2873,
+        "default_rate": 0.2417
+      },
+      {
+        "category": "Female",
+        "count": 18112,
+        "defaults": 3763,
+        "default_rate": 0.2078
+      }
+    ],
+    "default_rate_by_education": [
+      {
+        "category": "Graduate School",
+        "count": 10585,
+        "defaults": 2036,
+        "default_rate": 0.1923
+      },
+      {
+        "category": "University",
+        "count": 14030,
+        "defaults": 3330,
+        "default_rate": 0.2373
+      },
+      {
+        "category": "High School",
+        "count": 4917,
+        "defaults": 1237,
+        "default_rate": 0.2516
+      },
+      {
+        "category": "Other",
+        "count": 468,
+        "defaults": 33,
+        "default_rate": 0.0705
+      }
+    ],
+    "default_rate_by_marriage": [
+      {
+        "category": "Married",
+        "count": 13659,
+        "defaults": 3206,
+        "default_rate": 0.2347
+      },
+      {
+        "category": "Single",
+        "count": 15964,
+        "defaults": 3341,
+        "default_rate": 0.2093
+      },
+      {
+        "category": "Other",
+        "count": 377,
+        "defaults": 89,
+        "default_rate": 0.2361
+      }
+    ],
+    "default_rate_by_age_group": [
+      {
+        "category": "21-29",
+        "count": 9618,
+        "defaults": 2197,
+        "default_rate": 0.2284
+      },
+      {
+        "category": "30-39",
+        "count": 11238,
+        "defaults": 2276,
+        "default_rate": 0.2025
+      },
+      {
+        "category": "40-49",
+        "count": 6464,
+        "defaults": 1485,
+        "default_rate": 0.2297
+      },
+      {
+        "category": "50-59",
+        "count": 2341,
+        "defaults": 582,
+        "default_rate": 0.2486
+      },
+      {
+        "category": "60+",
+        "count": 339,
+        "defaults": 96,
+        "default_rate": 0.2832
+      }
+    ],
+    "default_rate_by_limit_tier": [
+      {
+        "category": "<=50k",
+        "count": 7676,
+        "defaults": 2440,
+        "default_rate": 0.3179
+      },
+      {
+        "category": "50k-100k",
+        "count": 4822,
+        "defaults": 1244,
+        "default_rate": 0.258
+      },
+      {
+        "category": "100k-200k",
+        "count": 7880,
+        "defaults": 1535,
+        "default_rate": 0.1948
+      },
+      {
+        "category": "200k-350k",
+        "count": 6265,
+        "defaults": 969,
+        "default_rate": 0.1547
+      },
+      {
+        "category": ">350k",
+        "count": 3357,
+        "defaults": 448,
+        "default_rate": 0.1335
+      }
+    ],
+    "default_rate_by_pay_1": [
+      {
+        "category": "-2",
+        "count": 2759,
+        "defaults": 365,
+        "default_rate": 0.1323
+      },
+      {
+        "category": "-1",
+        "count": 5686,
+        "defaults": 954,
+        "default_rate": 0.1678
+      },
+      {
+        "category": "0",
+        "count": 14737,
+        "defaults": 1888,
+        "default_rate": 0.1281
+      },
+      {
+        "category": "1",
+        "count": 3688,
+        "defaults": 1252,
+        "default_rate": 0.3395
+      },
+      {
+        "category": "2",
+        "count": 2667,
+        "defaults": 1844,
+        "default_rate": 0.6914
+      },
+      {
+        "category": "3",
+        "count": 322,
+        "defaults": 244,
+        "default_rate": 0.7578
+      },
+      {
+        "category": "4",
+        "count": 76,
+        "defaults": 52,
+        "default_rate": 0.6842
+      },
+      {
+        "category": "5",
+        "count": 26,
+        "defaults": 13,
+        "default_rate": 0.5
+      },
+      {
+        "category": "6",
+        "count": 11,
+        "defaults": 6,
+        "default_rate": 0.5455
+      },
+      {
+        "category": "7",
+        "count": 9,
+        "defaults": 7,
+        "default_rate": 0.7778
+      },
+      {
+        "category": "8",
+        "count": 19,
+        "defaults": 11,
+        "default_rate": 0.5789
+      }
+    ],
+    "monthly_bill_and_payment_trends": [
+      {
+        "month_index": 1,
+        "label": "Sep 2005",
+        "mean_bill_amt": 51223.33,
+        "median_bill_amt": 22381.5,
+        "mean_pay_amt": 5663.58,
+        "median_pay_amt": 2100.0
+      },
+      {
+        "month_index": 2,
+        "label": "Aug 2005",
+        "mean_bill_amt": 49179.08,
+        "median_bill_amt": 21200.0,
+        "mean_pay_amt": 5921.16,
+        "median_pay_amt": 2009.0
+      },
+      {
+        "month_index": 3,
+        "label": "Jul 2005",
+        "mean_bill_amt": 47013.15,
+        "median_bill_amt": 20088.5,
+        "mean_pay_amt": 5225.68,
+        "median_pay_amt": 1800.0
+      },
+      {
+        "month_index": 4,
+        "label": "Jun 2005",
+        "mean_bill_amt": 43262.95,
+        "median_bill_amt": 19052.0,
+        "mean_pay_amt": 4826.08,
+        "median_pay_amt": 1500.0
+      },
+      {
+        "month_index": 5,
+        "label": "May 2005",
+        "mean_bill_amt": 40311.4,
+        "median_bill_amt": 18104.5,
+        "mean_pay_amt": 4799.39,
+        "median_pay_amt": 1500.0
+      },
+      {
+        "month_index": 6,
+        "label": "Apr 2005",
+        "mean_bill_amt": 38871.76,
+        "median_bill_amt": 17071.0,
+        "mean_pay_amt": 5215.5,
+        "median_pay_amt": 1500.0
+      }
+    ],
+    "top_correlations_with_target": [
+      {
+        "feature": "months_delayed",
+        "pearson_r": 0.3984
+      },
+      {
+        "feature": "max_delay_months",
+        "pearson_r": 0.3704
+      },
+      {
+        "feature": "PAY_1",
+        "pearson_r": 0.3248
+      },
+      {
+        "feature": "PAY_2",
+        "pearson_r": 0.2636
+      },
+      {
+        "feature": "PAY_3",
+        "pearson_r": 0.2353
+      },
+      {
+        "feature": "PAY_4",
+        "pearson_r": 0.2166
+      },
+      {
+        "feature": "PAY_5",
+        "pearson_r": 0.2041
+      },
+      {
+        "feature": "PAY_6",
+        "pearson_r": 0.1869
+      },
+      {
+        "feature": "LIMIT_BAL",
+        "pearson_r": -0.1535
+      },
+      {
+        "feature": "avg_pay_amt",
+        "pearson_r": -0.1024
+      },
+      {
+        "feature": "pay_to_bill_ratio",
+        "pearson_r": -0.0887
+      },
+      {
+        "feature": "utilization_sep",
+        "pearson_r": 0.0864
+      },
+      {
+        "feature": "PAY_AMT1",
+        "pearson_r": -0.0729
+      },
+      {
+        "feature": "BILL_AMT1",
+        "pearson_r": -0.0196
+      },
+      {
+        "feature": "AGE",
+        "pearson_r": 0.0139
+      },
+      {
+        "feature": "avg_bill_amt",
+        "pearson_r": -0.0127
+      }
+    ]
+  },
+  "modeling": {
+    "train_rows": 24000,
+    "test_rows": 6000,
+    "positive_rate_test": 0.2212,
+    "models": {
+      "Logistic Regression": {
+        "cv_roc_auc_mean": 0.7621,
+        "cv_roc_auc_std": 0.0066,
+        "test_roc_auc": 0.7494,
+        "test_pr_auc": 0.5085,
+        "test_f1": 0.4158,
+        "test_precision": 0.6486,
+        "test_recall": 0.306,
+        "test_brier_score": 0.1419,
+        "confusion_matrix": {
+          "tn": 4453,
+          "fp": 220,
+          "fn": 921,
+          "tp": 406
+        }
+      },
+      "Logistic Regression (Balanced)": {
+        "cv_roc_auc_mean": 0.763,
+        "cv_roc_auc_std": 0.0062,
+        "test_roc_auc": 0.7511,
+        "test_pr_auc": 0.5037,
+        "test_f1": 0.5074,
+        "test_precision": 0.4365,
+        "test_recall": 0.6059,
+        "test_brier_score": 0.1927,
+        "confusion_matrix": {
+          "tn": 3635,
+          "fp": 1038,
+          "fn": 523,
+          "tp": 804
+        }
+      },
+      "Random Forest": {
+        "cv_roc_auc_mean": 0.7864,
+        "cv_roc_auc_std": 0.005,
+        "test_roc_auc": 0.7768,
+        "test_pr_auc": 0.5544,
+        "test_f1": 0.5381,
+        "test_precision": 0.4875,
+        "test_recall": 0.6006,
+        "test_brier_score": 0.1708,
+        "confusion_matrix": {
+          "tn": 3835,
+          "fp": 838,
+          "fn": 530,
+          "tp": 797
+        }
+      },
+      "HistGradientBoosting": {
+        "cv_roc_auc_mean": 0.7851,
+        "cv_roc_auc_std": 0.0042,
+        "test_roc_auc": 0.7809,
+        "test_pr_auc": 0.5568,
+        "test_f1": 0.4675,
+        "test_precision": 0.6634,
+        "test_recall": 0.361,
+        "test_brier_score": 0.1347,
+        "confusion_matrix": {
+          "tn": 4430,
+          "fp": 243,
+          "fn": 848,
+          "tp": 479
+        }
+      }
+    },
+    "best_model_by_roc_auc": "HistGradientBoosting",
+    "top_random_forest_features": [
+      {
+        "feature": "PAY_1",
+        "importance": 0.1303
+      },
+      {
+        "feature": "months_delayed",
+        "importance": 0.1273
+      },
+      {
+        "feature": "max_delay_months",
+        "importance": 0.1168
+      },
+      {
+        "feature": "PAY_2",
+        "importance": 0.0531
+      },
+      {
+        "feature": "avg_pay_amt",
+        "importance": 0.0397
+      },
+      {
+        "feature": "utilization_sep",
+        "importance": 0.0388
+      },
+      {
+        "feature": "LIMIT_BAL",
+        "importance": 0.0357
+      },
+      {
+        "feature": "PAY_3",
+        "importance": 0.0339
+      },
+      {
+        "feature": "PAY_4",
+        "importance": 0.0318
+      },
+      {
+        "feature": "pay_to_bill_ratio",
+        "importance": 0.0316
+      },
+      {
+        "feature": "PAY_AMT1",
+        "importance": 0.0303
+      },
+      {
+        "feature": "avg_bill_amt",
+        "importance": 0.0298
+      },
+      {
+        "feature": "BILL_AMT1",
+        "importance": 0.0262
+      },
+      {
+        "feature": "PAY_AMT2",
+        "importance": 0.0248
+      },
+      {
+        "feature": "PAY_5",
+        "importance": 0.0237
+      }
+    ]
+  },
+  "figures": [
+    "01_target_and_demographics.png",
+    "02_credit_limit_and_bill_trends.png",
+    "03_repayment_status_default_rate.png",
+    "04_correlation_heatmap.png",
+    "05_model_evaluation.png"
+  ]
+}
