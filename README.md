@@ -45,7 +45,7 @@ source .venv/bin/activate
 pip install -r requirements.txt
 
 # Run unit tests
-pytest -v
+python -m pytest -v
 
 # Reproduce the full EDA report, metrics JSON, and figures
 python -m src.analyze --input data.xls --output-dir reports

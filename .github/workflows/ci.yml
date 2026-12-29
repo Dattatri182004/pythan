@@ -24,4 +24,4 @@ jobs:
         run: python -m py_compile src/analyze.py tests/test_analyze.py
 
       - name: Run unit tests
-        run: pytest -v
+        run: python -m pytest -v
